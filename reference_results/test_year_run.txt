@@ -1,0 +1,10 @@
+test year: 2025-12-01 to 2026-12-11 (258 days)
+  agent (10 networks)    test:    -7.3% (T -13 VZ +15 TMUS -24) drop 28 orders/day 0.8
+  single networks: median -5.7% (-10.7..+5.5)
+  shifted times median -5.4% (-6.3..-5.2) | average invested 93% | holding that amount all along: -6.5%
+  open orders kept at the next check 34% of 273
+  tree                   test:    -6.2% (T -12 VZ +17 TMUS -24) drop 28 orders/day 0.2
+  tree test : shifted times median -6.1% (-6.2..-6.0) | invested 100% | holding that amount all along: -6.8%
+  buy and hold           test:    -6.9% (T -13 VZ +17 TMUS -24)
+  hold one third         test:    -2.3% (T -4 VZ +6 TMUS -8)
+  dip rule 1%            test:    +5.3% (T +9 VZ +14 TMUS -8) drop 15 orders/day 6.1

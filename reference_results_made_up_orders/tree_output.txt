@@ -1,0 +1,55 @@
+tree_data_train.csv: 30672 rows
+tree_data_tune.csv: 11808 rows
+
+BUY tree agrees with the agent: train 73% (always '1c': 68%), tune 71% (always '1c': 67%)
+|--- market_1d <= 0.69
+|   |--- stock_5d <= 0.35
+|   |   |--- at_330 <= 0.50
+|   |   |   |--- class: 1c
+|   |   |--- at_330 >  0.50
+|   |   |   |--- class: no order
+|   |--- stock_5d >  0.35
+|   |   |--- holding <= 0.50
+|   |   |   |--- class: 1c
+|   |   |--- holding >  0.50
+|   |   |   |--- class: 1c
+|--- market_1d >  0.69
+|   |--- holding <= 0.50
+|   |   |--- stock_5d <= 0.61
+|   |   |   |--- class: 1c
+|   |   |--- stock_5d >  0.61
+|   |   |   |--- class: 1c
+|   |--- holding >  0.50
+|   |   |--- at_10 <= 0.50
+|   |   |   |--- class: no order
+|   |   |--- at_10 >  0.50
+|   |   |   |--- class: 1c
+
+
+SELL tree agrees with the agent: train 89% (always 'no order': 89%), tune 91% (always 'no order': 91%)
+|--- stock_5d <= 0.39
+|   |--- swing_5d <= 3.52
+|   |   |--- swing_today <= 1.42
+|   |   |   |--- class: no order
+|   |   |--- swing_today >  1.42
+|   |   |   |--- class: no order
+|   |--- swing_5d >  3.52
+|   |   |--- market_1d <= 0.83
+|   |   |   |--- class: no order
+|   |   |--- market_1d >  0.83
+|   |   |   |--- class: no order
+|--- stock_5d >  0.39
+|   |--- swing_5d <= 2.72
+|   |   |--- swing_today <= 0.86
+|   |   |   |--- class: no order
+|   |   |--- swing_today >  0.86
+|   |   |   |--- class: no order
+|   |--- swing_5d >  2.72
+|   |   |--- market_swing_today <= 1.28
+|   |   |   |--- class: no order
+|   |   |--- market_swing_today >  1.28
+|   |   |   |--- class: no order
+
+  tree                   train:   +35.9% (T +17 VZ -8 TMUS +98) drop 32 orders/day 0.0 |  tune:    -4.0% (T +11 VZ -7 TMUS -16) drop 20 orders/day 0.0
+  tree train: shifted times median +35.8% (+35.6..+35.9) | invested 100% | holding that amount all along: +35.0%
+  tree tune : shifted times median -4.0% (-4.2..-4.0) | invested 100% | holding that amount all along: -4.1%

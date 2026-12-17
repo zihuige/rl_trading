@@ -1,0 +1,78 @@
+replay: 153360 training rows, 21 inputs, cancel cost 0.005%
+  network 0 trained
+  network 1 trained
+  network 2 trained
+  network 3 trained
+  network 4 trained
+  network 5 trained
+  network 6 trained
+  network 7 trained
+  network 8 trained
+  network 9 trained
+  averaged agent         train:   +46.4% (T +41 VZ +0 TMUS +98) drop 28 orders/day 0.6 |  tune:    -3.9% (T +14 VZ -9 TMUS -16) drop 20 orders/day 0.6
+  single networks on tune: median -3.1% (-6.4..+2.7)
+  train: shifted times median +47.2% (+43.6..+48.8) | average invested 95% | holding that amount all along: +33.5%
+  tune : shifted times median -4.1% (-4.6..-3.8) | average invested 95% | holding that amount all along: -3.8%
+  train: open orders kept at the next check 31% of 347; cancelled or replaced 0.13 per stock per day
+  tune : open orders kept at the next check 32% of 94; cancelled or replaced 0.09 per stock per day
+
+  train: orders when both sides are possible and nothing is open, % of moments
+    swing today   no order  buy only  sell only  both |  buy at 1c  0.4%  1.2% | sell at 1c  0.4%  1.2%
+    calm              23        55          9    13 |        92     5     3 |         24    31    44
+    middle            25        65          4     6 |        87    12     1 |         44    14    42
+    wild              24        71          2     3 |        80    19     0 |         60    20    20
+    share of orders at 1.2%, wild minus calm: averaged -11 points; single networks -13..+2, 1 of 10 widen when wild
+
+  tune: orders when both sides are possible and nothing is open, % of moments
+    swing today   no order  buy only  sell only  both |  buy at 1c  0.4%  1.2% | sell at 1c  0.4%  1.2%
+    calm              25        57         10     8 |        91     5     4 |         37    20    43
+    middle            27        65          4     4 |        89    10     2 |         54     5    41
+    wild              25        71          2     2 |        83    17     0 |         75    12    13
+    share of orders at 1.2%, wild minus calm: averaged -11 points; single networks -15..-0, 0 of 10 widen when wild
+
+  10 networks, tune moments: same choice 10%, same outcome 34% (chance 29%)
+  network 100 trained
+  network 101 trained
+  network 102 trained
+  network 103 trained
+  network 200 trained
+  network 201 trained
+  network 202 trained
+  network 203 trained
+  networks from separate halves, tune moments: same outcome 26% (chance 26%), 0 points above chance
+
+  networks trained on half 1, tune moments: orders when both sides are possible and nothing is open, % of moments
+    swing today   no order  buy only  sell only  both |  buy at 1c  0.4%  1.2% | sell at 1c  0.4%  1.2%
+    calm               8        83          2     7 |        93     3     4 |          3     9    88
+    middle            13        82          1     4 |        89     7     4 |          3     8    89
+    wild              19        79          1     1 |        79    13     8 |          7     9    84
+    share of orders at 1.2%, wild minus calm: averaged -2 points; single networks -5..+12, 2 of 4 widen when wild
+
+  networks trained on half 2, tune moments: orders when both sides are possible and nothing is open, % of moments
+    swing today   no order  buy only  sell only  both |  buy at 1c  0.4%  1.2% | sell at 1c  0.4%  1.2%
+    calm              18        40         29    13 |        59    28    13 |         58    20    22
+    middle            16        45         27    12 |        65    23    12 |         62    19    18
+    wild              17        48         22    13 |        64    27     9 |         55    28    17
+    share of orders at 1.2%, wild minus calm: averaged -5 points; single networks -9..+6, 2 of 4 widen when wild
+
+steps | averaged: train, tune, tune orders/day | single networks on tune: median (range) | tune same outcome, points above chance: 10 networks / separate halves
+  100 |  +23.5%  -0.3% 4.4 |  -0.6% (-12.5..+7.5) | -0 / +1
+  200 |  +36.9%  +2.2% 3.1 |  +0.1% (-6.7..+14.5) | -1 / +0
+  300 |  +31.9%  +0.2% 3.5 |  +1.1% (-7.5..+6.0) | -0 / +0
+  400 |  +33.9%  -3.4% 2.1 |  -0.1% (-5.5..+7.2) | +0 / +0
+  500 |  +39.9%  -4.3% 2.1 |  -3.1% (-6.9..+0.3) | +2 / +1
+  600 |  +36.0%  -2.4% 0.9 |  -2.5% (-7.2..+13.3) | +2 / +1
+  700 |  +49.0%  -4.7% 1.4 |  -2.8% (-5.5..+4.3) | +3 / +0
+  800 |  +40.4%  -1.6% 0.4 |  -2.1% (-10.9..+4.3) | +3 / +0
+  900 |  +46.3%  -3.7% 0.9 |  -3.4% (-6.3..+1.3) | +4 / +0
+ 1000 |  +46.4%  -3.9% 0.6 |  -3.1% (-6.4..+2.7) | +5 / +0
+ 1100 |  +51.0%  -3.1% 1.0 |  -3.3% (-9.7..+1.7) | +6 / -0
+ 1200 |  +52.8%  -2.2% 0.8 |  -3.2% (-10.2..+0.8) | +7 / +0
+ 1300 |  +50.9%  -1.3% 0.9 |  -4.3% (-6.8..+0.9) | +9 / +0
+ 1400 |  +58.3%  -0.7% 1.0 |  -3.2% (-7.0..+1.1) | +9 / +1
+ 1500 |  +56.9%  -1.4% 0.9 |  -4.6% (-7.2..+1.1) | +10 / +1
+ 1600 |  +59.7%  +1.3% 0.9 |  -3.5% (-7.6..+1.8) | +10 / +2
+ 1700 |  +58.4%  -2.5% 0.8 |  -3.6% (-8.4..+0.8) | +10 / +2
+ 1800 |  +61.2%  -1.0% 0.9 |  -4.1% (-7.1..+3.9) | +11 / +2
+ 1900 |  +58.1%  -3.6% 0.9 |  -4.9% (-9.2..-0.2) | +11 / +2
+ 2000 |  +65.8%  -2.2% 0.9 |  -3.8% (-6.6..+3.9) | +11 / +2
