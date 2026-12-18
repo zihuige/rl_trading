@@ -1,5 +1,7 @@
 # Reinforcement learning for a casual day trader
 
+![visitors](https://api.visitorbadge.io/api/visitors?path=github.com%2Fzihuige%2Frl_trading&label=visitors&countColor=%23263759)
+
 An experiment, not investment advice. A small neural network (double DQN) learns when to place limit orders on three
 telecom stocks (AT&T `T`, Verizon `VZ`, T-Mobile `TMUS`) at four fixed times a day. The question was whether an agent can
 find a routine a person could follow, and the answer was: it does well on the days it learned from, about the same as

@@ -6,6 +6,8 @@ description: "An experiment with an AI day trader on three telecom stocks"
 
 Zihui Ge ([@zihuige](https://github.com/zihuige)) · December 16, 2026
 
+![visitors](https://api.visitorbadge.io/api/visitors?path=zihuige.github.io%2Frl_trading&label=visitors&countColor=%23263759)
+
 **This is an experiment, not investment advice.** I'm a casual trader, not a professional, and I'm not trying to get rich with this.
 
 ## The question
